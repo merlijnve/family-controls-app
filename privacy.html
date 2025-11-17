@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Nitrate – Privacy Policy</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Privacy Policy for Nitrate." />
+    <style>
+      body {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          sans-serif;
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 24px 16px 40px;
+        line-height: 1.6;
+        color: #222;
+        background-color: #f6f6f6;
+      }
+      header {
+        margin-bottom: 24px;
+        text-align: center;
+      }
+      main {
+        background: #fff;
+        padding: 24px;
+        border-radius: 12px;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+      }
+      h1,
+      h2,
+      h3 {
+        margin-top: 0;
+      }
+      a {
+        color: #0070f3;
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      .meta {
+        font-size: 0.9rem;
+        color: #666;
+      }
+      footer {
+        margin-top: 24px;
+        font-size: 0.85rem;
+        color: #777;
+        text-align: center;
+      }
+      ul {
+        padding-left: 20px;
+      }
+      .code-like {
+        font-family: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+          "Courier New", monospace;
+        font-size: 0.9em;
+        background: #f0f0f0;
+        padding: 2px 4px;
+        border-radius: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Privacy Policy</h1>
+      <p class="meta">for <strong>Nitrate</strong></p>
+    </header>
+
+    <main>
+      <p class="meta">Last updated: 2025-11-17</p>
+
+      <h2>1. Introduction</h2>
+      <p>
+        This Privacy Policy describes how <strong>Nitrate</strong> (the "App")
+        handles information when you use it. The App is developed and published
+        by <strong>Merlijn van Engelen</strong> ("we", "us", or "our").
+      </p>
+      <p>
+        For the purposes of the EU General Data Protection Regulation ("GDPR"),
+        we act as the <strong>data controller</strong> for the processing of
+        personal data that takes place through Nitrate.
+      </p>
+      <p>
+        The App helps you understand and balance your own digital habits by
+        combining screen time information with exercise and meditation data from
+        Apple Health, and by allowing you to configure Screen Time–style shields
+        on your own device. We are committed to respecting your privacy and
+        protecting your information.
+      </p>
+
+      <h2>2. Information We Collect</h2>
+
+      <h3>2.1 Information You Provide Directly</h3>
+      <p>
+        The App may allow you to provide certain information directly, for
+        example:
+      </p>
+      <ul>
+        <li>Your email address if you contact us for support.</li>
+        <li>Settings and preferences you configure in the App.</li>
+        <li>
+          Names or labels you assign to routines, focus modes, or time blocks.
+        </li>
+      </ul>
+
+      <h3>2.2 Apple Health (HealthKit) Data</h3>
+      <p>
+        With your <strong>explicit consent</strong>, the App uses Apple’s
+        HealthKit framework to access specific health data from the Apple Health
+        app. Health data is considered a special category of personal data under
+        the GDPR.
+      </p>
+      <p>Depending on your permissions, this may include:</p>
+      <ul>
+        <li><strong>Exercise minutes</strong></li>
+        <li><strong>Meditation / mindfulness minutes</strong></li>
+      </ul>
+      <p>
+        This data is used to display summaries and insights, and to compare
+        movement and mindfulness time with your screen time usage. The App:
+      </p>
+      <ul>
+        <li>
+          Only reads HealthKit data categories that you explicitly grant access
+          to through Apple’s system permission dialogs.
+        </li>
+        <li>Does <strong>not</strong> write any data back to HealthKit.</li>
+        <li>
+          Does <strong>not</strong> use HealthKit data for advertising or
+          profiling.
+        </li>
+      </ul>
+      <p>
+        You can change or revoke HealthKit permissions at any time in the Apple
+        Health app. If you withdraw your consent, the App will no longer be able
+        to access new HealthKit data.
+      </p>
+
+      <h3>2.3 Screen Time & FamilyControls Data</h3>
+      <p>
+        When you grant permission using Apple’s FamilyControls and Screen Time
+        APIs, the App may access information such as:
+      </p>
+      <ul>
+        <li>Time spent in specific apps or app categories on your device</li>
+        <li>Screen time summaries over selected periods</li>
+      </ul>
+      <p>This data is used to:</p>
+      <ul>
+        <li>Display your screen time usage in the App</li>
+        <li>
+          Provide comparisons between screen time and HealthKit
+          exercise/meditation data
+        </li>
+        <li>Support shielding and usage-limiting features you enable</li>
+      </ul>
+      <p>
+        Access is controlled by system-level FamilyControls authorization and
+        can be revoked at any time in the App or in Screen Time / Family
+        settings. Although the FamilyControls framework is often used for
+        parental controls,
+        <strong
+          >Nitrate uses it only for your own usage on your own devices</strong
+        >.
+      </p>
+
+      <h3>2.4 Shielding & Technical Use of FamilyControls</h3>
+      <p>
+        When you enable shielding features, the App may process information
+        about:
+      </p>
+      <ul>
+        <li>Which apps, categories, or websites you choose to shield</li>
+        <li>
+          When shielding is active (for example, during focus sessions or
+          downtime)
+        </li>
+      </ul>
+      <p>
+        To implement shielding in a safe and supported way, Nitrate uses the
+        FamilyControls APIs together with the
+        <span class="code-like">DeviceActivity</span> and
+        <span class="code-like">ManagedSettings</span> frameworks. In
+        particular, the App uses FamilyControls in order to:
+      </p>
+      <ul>
+        <li>
+          Request the system-level authorization required for any app to manage
+          Screen Time–style restrictions.
+        </li>
+        <li>
+          Present the official Apple-provided activity picker that lets you
+          choose which apps, categories, or websites can be monitored or
+          restricted.
+        </li>
+        <li>
+          Obtain the necessary application, category, and web-domain tokens that
+          identify what content may be limited.
+        </li>
+        <li>
+          Integrate with Apple’s <span class="code-like">DeviceActivity</span>
+          framework, which uses these selections to schedule and trigger
+          restriction events.
+        </li>
+        <li>
+          Work with <span class="code-like">ManagedSettings</span> to apply
+          shields: ManagedSettings alone cannot apply shielding unless
+          FamilyControls has provided authorization and valid content tokens.
+        </li>
+      </ul>
+      <p>
+        This technical integration ensures that shielding is built with Apple’s
+        official system mechanisms, rather than through unsupported or intrusive
+        methods.
+      </p>
+
+      <h3>2.5 Automatically Collected Information</h3>
+      <p>
+        The App may collect basic technical information necessary for it to work
+        properly, such as:
+      </p>
+      <ul>
+        <li>Device type and operating system version</li>
+        <li>Anonymous crash reports or error logs</li>
+      </ul>
+      <p>
+        We do not use third-party analytics SDKs for tracking individual users,
+        and we do not build advertising profiles from your data.
+      </p>
+
+      <h2>3. How We Use Information</h2>
+      <p>We use the information described above for the following purposes:</p>
+      <ul>
+        <li>
+          To display your screen time, exercise, and meditation summaries in the
+          App.
+        </li>
+        <li>To help you understand and manage your habits over time.</li>
+        <li>To apply shielding and usage-limiting features you configure.</li>
+        <li>To maintain and improve the App and its features.</li>
+        <li>To respond to your support requests and communications.</li>
+      </ul>
+
+      <h2>4. On-Device Processing and Data Storage</h2>
+      <p>
+        HealthKit and Screen Time data used by Nitrate are processed on your
+        device. We do not operate a backend server that stores this data, and it
+        is not transmitted to us for our own storage or analysis.
+      </p>
+      <p>
+        Any information used by the App remains on your device and is removed
+        when you delete the App, subject to platform-level backup and restore
+        behavior. Health data stored in Apple Health is managed separately by
+        the system.
+      </p>
+
+      <h2>5. Legal Basis (GDPR)</h2>
+      <p>
+        Under the GDPR, we must have a legal basis to process your personal
+        data. Depending on the specific processing activity, we rely on the
+        following legal bases:
+      </p>
+      <ul>
+        <li>
+          <strong>Consent</strong> (Article 6(1)(a) and Article 9(2)(a) GDPR)
+          for:
+          <ul>
+            <li>Accessing Apple Health (HealthKit) data.</li>
+            <li>
+              Accessing Screen Time and FamilyControls data and applying
+              shields.
+            </li>
+          </ul>
+          You can withdraw your consent at any time by adjusting your device
+          settings (Health permissions, Screen Time / FamilyControls) or by
+          uninstalling the App. Withdrawal of consent does not affect the
+          lawfulness of processing based on consent before its withdrawal.
+        </li>
+        <li>
+          <strong>Legitimate interests</strong> (Article 6(1)(f) GDPR) for:
+          <ul>
+            <li>Ensuring the security and stability of the App.</li>
+            <li>Maintaining and improving the App and its features.</li>
+          </ul>
+          When we rely on legitimate interests, we balance our interests against
+          your rights and expectations.
+        </li>
+        <li>
+          <strong>Legal obligations</strong> (Article 6(1)(c) GDPR) where we are
+          required to retain or disclose certain information to comply with law
+          or regulatory requests.
+        </li>
+      </ul>
+
+      <h2>6. Intended Users and Age</h2>
+      <p>
+        Nitrate is intended for individual users who manage their own device
+        usage. It is not designed to manage or monitor other people’s devices
+        without their knowledge or consent.
+      </p>
+      <p>
+        We do not knowingly collect personal information from children for our
+        own independent purposes. If you believe we may have inadvertently
+        received such information, please contact us so we can address the
+        issue.
+      </p>
+
+      <h2>7. Sharing of Information</h2>
+      <p>We do <strong>not</strong> sell your personal information.</p>
+      <p>We may share limited information in the following circumstances:</p>
+      <ul>
+        <li>When required by law, regulation, or legal process.</li>
+        <li>
+          In connection with a merger, acquisition, or other business transfer,
+          where applicable.
+        </li>
+      </ul>
+
+      <h2>8. Data Retention</h2>
+      <p>
+        Because Nitrate processes your usage data on-device, we do not maintain
+        separate server-side records about your Health or Screen Time data.
+      </p>
+      <p>
+        Local app data is retained on your device for as long as you use the
+        App. You can remove this data by deleting the App, subject to system
+        backups and restore behavior.
+      </p>
+
+      <h2>9. Your Rights and Choices (GDPR)</h2>
+      <p>
+        If you are in the European Economic Area, the United Kingdom, or another
+        jurisdiction with similar data protection laws, you may have the
+        following rights in relation to your personal data:
+      </p>
+      <ul>
+        <li>
+          <strong>Right of access</strong> – to obtain confirmation as to
+          whether we process personal data about you and to receive a copy of
+          that data.
+        </li>
+        <li>
+          <strong>Right to rectification</strong> – to request correction of
+          inaccurate or incomplete personal data.
+        </li>
+        <li>
+          <strong>Right to erasure</strong> – to request deletion of your
+          personal data in certain circumstances (for example, when data is no
+          longer needed or you withdraw consent).
+        </li>
+        <li>
+          <strong>Right to restriction of processing</strong> – to request that
+          we temporarily restrict our processing of your personal data in
+          specific situations.
+        </li>
+        <li>
+          <strong>Right to data portability</strong> – to receive personal data
+          you have provided to us in a structured, commonly used and
+          machine-readable format and to transmit it to another controller,
+          where technically feasible and where the processing is based on
+          consent or contract and carried out by automated means.
+        </li>
+        <li>
+          <strong>Right to object</strong> – to object to processing based on
+          our legitimate interests, on grounds relating to your particular
+          situation.
+        </li>
+        <li>
+          <strong>Right to withdraw consent</strong> – where processing is based
+          on your consent, you may withdraw that consent at any time.
+        </li>
+        <li>
+          <strong>Right to lodge a complaint</strong> – to lodge a complaint
+          with your local data protection authority if you believe that our
+          processing of your personal data infringes applicable data protection
+          laws.
+        </li>
+      </ul>
+      <p>
+        Because most processing in Nitrate happens on your device, many of these
+        rights can effectively be exercised by changing your device settings or
+        by deleting the App. You can also revoke the App’s access to:
+      </p>
+      <ul>
+        <li>Health data via the Apple Health app settings.</li>
+        <li>
+          Screen Time and FamilyControls data via Screen Time / Family settings.
+        </li>
+      </ul>
+      <p>
+        To exercise any of your rights in relation to data we control (for
+        example, support emails you send us), please contact us using the
+        details in the "Contact" section below.
+      </p>
+
+      <h2>10. International Transfers</h2>
+      <p>
+        Because Nitrate does not transfer your Health or Screen Time data to our
+        own servers, routine use of the App does not involve international
+        transfers of that data. If you contact us by email or similar channels,
+        communication data may be processed in other countries depending on your
+        email provider.
+      </p>
+
+      <h2>11. Security</h2>
+      <p>
+        We take reasonable technical and organizational measures to protect your
+        information against unauthorized access, loss, or misuse. However, no
+        system can be completely secure, and we cannot guarantee absolute
+        security.
+      </p>
+
+      <h2>12. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time, for example to
+        reflect changes in the App or applicable laws. When we make material
+        changes, we will update the "Last updated" date at the top of this page
+        and, where appropriate, notify you in the App.
+      </p>
+
+      <h2>13. Contact</h2>
+      <p>
+        If you have any questions or concerns about this Privacy Policy, our
+        handling of information, or if you wish to exercise your data protection
+        rights, please contact:
+      </p>
+      <p>
+        <strong>Merlijn van Engelen</strong><br />
+        Email:
+        <a href="mailto:merlijnvanengelen@gmail.com"
+          >merlijnvanengelen@gmail.com</a
+        ><br />
+      </p>
+
+      <h2>14. Additional Information for Specific Jurisdictions</h2>
+      <p>
+        If you are located in the European Economic Area, the United Kingdom, or
+        another jurisdiction with specific data protection rules, you may have
+        additional rights under local law. You can contact your local data
+        protection authority for more information or to lodge a complaint. You
+        can also contact us using the details above if you have questions about
+        how this Policy applies to you.
+      </p>
+    </main>
+
+    <footer>
+      <p>
+        &copy; <span id="year"></span> Merlijn van Engelen. All rights reserved.
+        ·
+        <a href="index.html">Back to App Site</a>
+      </p>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

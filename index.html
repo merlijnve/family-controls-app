@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Nitrate – Screen Time, Exercise & Mindfulness Insights</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Nitrate combines your screen time with Apple Health exercise and mindfulness data, and uses Apple’s FamilyControls APIs to safely apply app shielding on your own device."
+    />
+    <style>
+      body {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          sans-serif;
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 24px 16px 40px;
+        line-height: 1.6;
+        color: #222;
+        background-color: #f6f6f6;
+      }
+      header {
+        text-align: center;
+        margin-bottom: 32px;
+      }
+      header h1 {
+        margin-bottom: 4px;
+      }
+      header p {
+        margin-top: 4px;
+        color: #555;
+      }
+      main {
+        background: #fff;
+        padding: 24px;
+        border-radius: 12px;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+      }
+      section {
+        margin-bottom: 24px;
+      }
+      h2 {
+        margin-top: 0;
+        margin-bottom: 8px;
+        font-size: 1.25rem;
+      }
+      h3 {
+        margin-bottom: 6px;
+        margin-top: 18px;
+        font-size: 1.05rem;
+      }
+      a {
+        color: #0070f3;
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      .meta {
+        font-size: 0.9rem;
+        color: #666;
+      }
+      .contact-box {
+        border-left: 3px solid #0070f3;
+        padding-left: 12px;
+        margin-top: 12px;
+      }
+      footer {
+        margin-top: 24px;
+        font-size: 0.85rem;
+        color: #777;
+        text-align: center;
+      }
+      ul {
+        padding-left: 20px;
+      }
+      .code-like {
+        font-family: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+          "Courier New", monospace;
+        font-size: 0.9em;
+        background: #f0f0f0;
+        padding: 2px 4px;
+        border-radius: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Nitrate</h1>
+      <p class="meta">Developed by Merlijn van Engelen</p>
+    </header>
+
+    <main>
+      <section>
+        <h2>About the App</h2>
+        <p>
+          <strong>Nitrate</strong> is an iOS app that helps you understand and
+          improve your daily habits by combining
+          <strong>screen time usage</strong> with <strong>exercise</strong> and
+          <strong>meditation</strong> data from Apple&nbsp;Health.
+        </p>
+        <p>
+          It is designed for individual users who want a clear overview of how
+          much time they spend on their device versus how much time they spend
+          moving and unwinding – and who want the option to gently block
+          distracting apps using Apple’s official shielding APIs.
+        </p>
+      </section>
+
+      <section>
+        <h2>Use of Apple Health (HealthKit)</h2>
+        <p>Nitrate integrates with Apple Health (HealthKit) to read:</p>
+        <ul>
+          <li>
+            <strong>Exercise minutes</strong> (for example, active or workout
+            minutes)
+          </li>
+          <li><strong>Meditation / mindfulness minutes</strong></li>
+        </ul>
+        <p>This data is used to display summaries and insights such as:</p>
+        <ul>
+          <li>Daily and weekly exercise duration</li>
+          <li>Daily and weekly meditation or mindfulness duration</li>
+          <li>Comparisons between screen time and active / mindful time</li>
+        </ul>
+        <p>
+          Nitrate
+          <strong>does not write any data to Apple Health</strong> and does not
+          access any HealthKit categories beyond what you explicitly grant. You
+          can change or revoke Health permissions at any time in the Apple
+          Health app.
+        </p>
+      </section>
+
+      <section>
+        <h2>Use of Family Controls & Screen Time Data</h2>
+        <p>
+          Nitrate uses Apple’s <strong>FamilyControls</strong> framework and
+          Screen Time APIs to access your own app usage information on this
+          device, after you grant permission. This may include:
+        </p>
+        <ul>
+          <li>Time spent in specific apps or app categories</li>
+          <li>Screen time summaries over selected periods</li>
+        </ul>
+        <p>This data is used to:</p>
+        <ul>
+          <li>Show daily and weekly usage summaries</li>
+          <li>Compare screen time to your exercise and meditation minutes</li>
+          <li>Support shielding and usage-limiting features you enable</li>
+        </ul>
+        <p>
+          Access is granted through the standard system authorization flow and
+          can be revoked at any time in Nitrate or in Screen Time / Family
+          Controls settings.
+        </p>
+        <p>
+          Although the FamilyControls framework is often associated with
+          parental controls,
+          <strong
+            >Nitrate uses it only for your own usage on your own devices</strong
+          >, to provide Screen Time–style controls and shields in a way that is
+          consistent with Apple’s platform design.
+        </p>
+
+        <h3>Why FamilyControls Is Technically Required</h3>
+        <p>
+          Nitrate relies on the FamilyControls APIs because this is the only
+          Apple-supported way for an app to safely request and manage Screen
+          Time–style restrictions on iOS. In particular, the app uses
+          FamilyControls in order to:
+        </p>
+        <ul>
+          <li>
+            Request the <strong>system-level authorization</strong> that any app
+            must have before it can manage Screen Time–style restrictions or
+            apply shields.
+          </li>
+          <li>
+            Present the official
+            <strong>Apple-provided activity picker</strong>, which lets you
+            choose which apps, categories, or websites can be monitored or
+            restricted.
+          </li>
+          <li>
+            Obtain the necessary
+            <strong>application, category, and web-domain tokens</strong>
+            that identify the content you have chosen to limit.
+          </li>
+          <li>
+            Integrate with Apple’s <span class="code-like">DeviceActivity</span>
+            framework, which uses those selections to schedule and trigger
+            restriction events at the appropriate times.
+          </li>
+          <li>
+            Work together with the
+            <span class="code-like">ManagedSettings</span>
+            framework: ManagedSettings alone cannot apply shielding unless
+            FamilyControls has first provided authorization and valid content
+            tokens.
+          </li>
+        </ul>
+        <p>
+          Without FamilyControls, Nitrate would not be able to present the
+          standard Apple UI for choosing what to restrict, nor apply shields in
+          a secure, system-integrated way.
+        </p>
+      </section>
+
+      <section>
+        <h2>Use of Shielding</h2>
+        <p>
+          Nitrate uses the <strong>shielding</strong> capabilities provided by
+          Apple’s FamilyControls and ManagedSettings frameworks to help you
+          limit access to apps and app categories when you choose to.
+        </p>
+        <p>When you configure shielding, the app can:</p>
+        <ul>
+          <li>
+            Temporarily block or dim access to selected apps or categories
+          </li>
+          <li>Encourage breaks after extended usage</li>
+          <li>Support routines such as focus sessions or downtime</li>
+        </ul>
+        <p>
+          Shielding is always under your control and can be adjusted or turned
+          off at any time.
+        </p>
+      </section>
+
+      <section>
+        <h2>Data Handling & Privacy</h2>
+        <p>Nitrate is designed with privacy in mind:</p>
+        <ul>
+          <li>
+            HealthKit and Screen Time data are accessed only after you grant
+            explicit permission.
+          </li>
+          <li>
+            Only the Health and Screen Time categories needed for the app’s
+            features are requested.
+          </li>
+          <li>
+            Data is processed on your device and is not sent to external
+            servers.
+          </li>
+          <li>
+            We do not use your data for advertising and do not sell your data.
+          </li>
+        </ul>
+        <p>
+          For full details, please read our
+          <a href="privacy.html">Privacy Policy</a>.
+        </p>
+      </section>
+
+      <section>
+        <h2>Contact</h2>
+        <p>
+          If you have any questions about the app, data usage, or entitlements,
+          you can contact me, the developer:
+        </p>
+        <div class="contact-box">
+          <p>
+            <strong>Name:</strong> Merlijn van Engelen<br />
+            <strong>Email:</strong>
+            <a href="mailto:merlijnvanengelen@gmail.com"
+              >merlijnvanengelen@gmail.com</a
+            ><br />
+            <strong>Country/Region:</strong> Amsterdam, The Netherlands
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        &copy; <span id="year"></span> Merlijn van Engelen. All rights reserved.
+        ·
+        <a href="privacy.html">Privacy Policy</a>
+      </p>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
